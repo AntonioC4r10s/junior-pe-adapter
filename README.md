@@ -36,7 +36,7 @@ Para que o computador reconheça o dispositivo como **Jr PE Adapter**:
 1. Feche o Arduino IDE.
 2. Localize o arquivo `boards.txt` em `%LOCALAPPDATA%\Arduino15\packages\arduino\hardware\avr\[versão]\`.
 3. Procure pela seção do Arduino Leonardo.
-4. Altere o valor de `leonardo.build.usb_product` para `"Jr PE Adapater"`.
+4. Altere o valor de `leonardo.build.usb_product` para `"SEU_ADAPTADOR"`.
 5. Salve o arquivo e abra o IDE.
 
 ## 🚀 Como Usar
