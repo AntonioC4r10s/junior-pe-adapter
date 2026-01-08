@@ -1,4 +1,4 @@
-# Jr PE Adapter 🎸
+# Jr PE Adapter 🎹
 
 O **Jr PE Adapter** é um controlador de pedal de expressão USB-MIDI de baixa latência e **Plug-and-Play**. Desenvolvido com o microcontrolador **Arduino Pro Micro (ATmega32U4)**, ele converte sinais analógicos de um pedal de expressão comum em mensagens MIDI nativas, permitindo o controle de efeitos em tempo real (Wah, Volume, Whammy) em qualquer DAW ou plugin.
 
